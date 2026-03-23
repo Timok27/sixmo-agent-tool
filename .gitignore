@@ -1,0 +1,14 @@
+﻿node_modules/
+dist/
+artifacts/
+logs/
+.env
+.env.*
+*.log
+site_index.html
+site_bundle.js
+formstep_chunk.js
+coverage/
+playwright-report/
+.DS_Store
+Thumbs.db
